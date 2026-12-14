@@ -2528,4 +2528,453 @@ footer {
       }
       updateCaption();
       updateVideo();
-      
+      <!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Piyush AI Advertisement — CEO: पीयूष कुमार सिंह</title>
+  <style>
+    :root {
+      --bg: #090d16;
+      --panel: #111827;
+      --card: #162033;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #6366f1;
+      --accent-2: #22d3ee;
+      --border: rgba(255, 255, 255, 0.1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #18233d 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.55;
+    }
+
+    .wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 20px 16px 60px;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .brand img {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      background: #1e293b;
+    }
+
+    .brand-title {
+      font-size: 1.2rem;
+      font-weight: 800;
+    }
+
+    .brand-title span {
+      color: var(--accent-2);
+    }
+
+    .ceo-badge {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+    }
+
+    .ceo-badge strong {
+      color: var(--accent-2);
+    }
+
+    .ad-box {
+      margin-top: 22px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+    }
+
+    .ad-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .ad-head h1 {
+      font-size: 1.25rem;
+      color: var(--accent-2);
+    }
+
+    .timer-pill {
+      background: var(--card);
+      border: 1px solid var(--accent-2);
+      color: var(--accent-2);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .stage {
+      background: #05080f;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      min-height: 250px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .presenter-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .avatar {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #070b14;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      font-size: 1rem;
+    }
+
+    .scene-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .scene-sub {
+      font-size: 0.85rem;
+      color: var(--accent-2);
+    }
+
+    .script-text {
+      font-size: 1.02rem;
+      color: var(--text);
+      background: rgba(22, 32, 51, 0.75);
+      border-left: 4px solid var(--accent-2);
+      padding: 14px 16px;
+      border-radius: 10px;
+    }
+
+    .progress-wrap {
+      width: 100%;
+      height: 8px;
+      background: var(--card);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      transition: width 0.4s linear;
+    }
+
+    .controls {
+      margin-top: 14px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn {
+      background: linear-gradient(135deg, var(--accent), #4f46e5);
+      color: #fff;
+      border: none;
+      padding: 9px 15px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn.secondary {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    label.file-btn {
+      background: var(--card);
+      border: 1px dashed var(--accent-2);
+      color: var(--accent-2);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    input[type="file"] {
+      display: none;
+    }
+
+    video {
+      width: 100%;
+      max-height: 360px;
+      border-radius: 12px;
+      margin-top: 14px;
+      background: #000;
+    }
+
+    footer {
+      margin-top: 24px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+    }
+
+    footer h3 {
+      color: var(--accent-2);
+      font-size: 1.05rem;
+      margin-bottom: 10px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-grid strong {
+      color: var(--text);
+      display: block;
+      margin-bottom: 3px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#top">
+        <img src="logo.png" alt="Piyush AI Logo" onerror="this.style.display='none'" />
+        <div class="brand-title">Piyush <span>AI</span> Advertisement</div>
+      </a>
+      <div class="ceo-badge">CEO &amp; Owner: <strong>पीयूष कुमार सिंह</strong></div>
+    </header>
+
+    <section class="ad-box">
+      <div class="ad-head">
+        <h1>5-Minute App Advertisement Tour</h1>
+        <div id="timer-display" class="timer-pill">00:00 / 05:00</div>
+      </div>
+
+      <div class="stage">
+        <div class="presenter-row">
+          <div class="avatar">GUIDE</div>
+          <div>
+            <div id="scene-title" class="scene-title">भाग 1: Piyush AI Studio का परिचय</div>
+            <div id="scene-sub" class="scene-sub">00:00 – 01:00 • CEO: पीयूष कुमार सिंह</div>
+          </div>
+        </div>
+
+        <div id="script-text" class="script-text">
+          नमस्कार! स्वागत है Piyush AI Studio में। इस ऐप के CEO और ओनर पीयूष कुमार सिंह हैं। यहाँ आपको वीडियो एडिटिंग, फ़ोटो व ड्राइंग, और वेबसाइट मेकिंग के टूल्स एक ही जगह मिलते हैं।
+        </div>
+
+        <div class="progress-wrap">
+          <div id="progress-bar" class="progress-bar"></div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button type="button" class="btn" id="play-btn" onclick="startAd()">5-Min Tour शुरू करें</button>
+        <button type="button" class="btn secondary" onclick="pauseAd()">Pause</button>
+        <button type="button" class="btn secondary" onclick="resetAd()">Reset</button>
+        <label class="file-btn">
+          अपना 5-Min वीडियो (.mp4) लगाएं
+          <input type="file" id="ad-video-file" accept="video/*" />
+        </label>
+      </div>
+
+      <video id="custom-ad-video" class="hidden" controls></video>
+    </section>
+
+    <footer>
+      <h3>ओनर और पता</h3>
+      <div class="footer-grid">
+        <div>
+          <strong>CEO / Owner</strong>
+          पीयूष कुमार सिंह
+        </div>
+        <div>
+          <strong>Address</strong>
+          विलेज मगैया चक, पोस्ट बनहरा, पुलिस स्टेशन गंगटा और पोस्ट ऑफिस बनहरा, डिस्ट्रिक्ट मुंगेर, पिन कोड 811213, स्टेट बिहार, इंडिया
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const TOTAL_SECONDS = 300; // 5 मिनट
+    let elapsed = 0;
+    let intervalId = null;
+
+    const scenes = [
+      {
+        start: 0,
+        end: 60,
+        title: "भाग 1: Piyush AI Studio का परिचय",
+        sub: "00:00 – 01:00 • CEO: पीयूष कुमार सिंह",
+        text: "नमस्कार! स्वागत है Piyush AI Studio में। इसके CEO और ओनर पीयूष कुमार सिंह हैं। इस वेबसाइट में आप एक ही जगह पर क्रिएटिव टूल्स इस्तेमाल कर सकते हैं।"
+      },
+      {
+        start: 60,
+        end: 120,
+        title: "भाग 2: मात्र ₹10 का सब्सक्रिप्शन",
+        sub: "01:00 – 02:00 • आसान एक्सेस",
+        text: "इस ऐप के टूल्स का इस्तेमाल करने के लिए सब्सक्रिप्शन मात्र ₹10 रखा गया है। पास डालते ही आपके लिए इन-बिल्ट स्टूडियो टूल्स खुल जाते हैं।"
+      },
+      {
+        start: 120,
+        end: 180,
+        title: "भाग 3: Video Editing Studio",
+        sub: "02:00 – 03:00 • Trim, Speed, Filters & Captions",
+        text: "Video Editing सेक्शन में आप वीडियो लोड करके स्पीड बदल सकते हैं, स्टार्ट-एंड ट्रिम सेट कर सकते हैं, ब्राइटनेस व फ़िल्टर लगा सकते हैं और कैप्शन जोड़ सकते हैं।"
+      },
+      {
+        start: 180,
+        end: 240,
+        title: "भाग 4: Photo, Drawing & Website Making",
+        sub: "03:00 – 04:00 • सब कुछ एक ही ऐप में",
+        text: "यहाँ Photo और Drawing कैनवास पर आप रंग, टेक्स्ट और फ़िल्टर के साथ काम कर सकते हैं, और Website Making में कोड लिखकर तुरंत लाइव प्रिव्यू देख सकते हैं।"
+      },
+      {
+        start: 240,
+        end: 300,
+        title: "भाग 5: पता और शुरुआत करें",
+        sub: "04:00 – 05:00 • विलेज मगैया चक, बिहार",
+        text: "CEO और ओनर पीयूष कुमार सिंह, पता: विलेज मगैया चक, पोस्ट बनहरा, पुलिस स्टेशन गंगटा और पोस्ट ऑफिस बनहरा, डिस्ट्रिक्ट मुंगेर, पिन कोड 811213, स्टेट बिहार, इंडिया। अभी शुरू करें!"
+      }
+    ];
+
+    function fmt(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    }
+
+    function speakText(text) {
+      if (!("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = "hi-IN";
+      window.speechSynthesis.speak(utter);
+    }
+
+    function updateScene() {
+      document.getElementById("timer-display").textContent =
+        `${fmt(elapsed)} / 05:00`;
+      document.getElementById("progress-bar").style.width =
+        `${Math.min(100, (elapsed / TOTAL_SECONDS) * 100)}%`;
+
+      const current =
+        scenes.find((sc) => elapsed >= sc.start && elapsed < sc.end) ||
+        scenes[scenes.length - 1];
+
+      const prevTitle = document.getElementById("scene-title").textContent;
+      document.getElementById("scene-title").textContent = current.title;
+      document.getElementById("scene-sub").textContent = current.sub;
+      document.getElementById("script-text").textContent = current.text;
+
+      if (prevTitle !== current.title && intervalId) {
+        speakText(current.text);
+      }
+    }
+
+    function startAd() {
+      if (intervalId) return;
+      const current =
+        scenes.find((sc) => elapsed >= sc.start && elapsed < sc.end) ||
+        scenes[scenes.length - 1];
+      speakText(current.text);
+
+      intervalId = setInterval(() => {
+        if (elapsed < TOTAL_SECONDS) {
+          elapsed += 1;
+          updateScene();
+        } else {
+          pauseAd();
+        }
+      }, 1000);
+    }
+
+    function pauseAd() {
+      clearInterval(intervalId);
+      intervalId = null;
+      if ("speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+      }
+    }
+
+    function resetAd() {
+      pauseAd();
+      elapsed = 0;
+      updateScene();
+    }
+
+    document.getElementById("ad-video-file").addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const vid = document.getElementById("custom-ad-video");
+      vid.classList.remove("hidden");
+      vid.src = URL.createObjectURL(file);
+      vid.load();
+      vid.play();
+    });
+
+    updateScene();
+  </script>
+</body>
+</html>
+
