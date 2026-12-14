@@ -667,3 +667,485 @@ footer {
   </script>
 </body>
 </html>
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Piyush AI — CEO: पीयूष कुमार सिंह</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card: #131a2a;
+      --card-hover: #1b253b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #6366f1;
+      --accent-2: #22d3ee;
+      --border: rgba(255, 255, 255, 0.09);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #172036 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 24px 18px 60px;
+    }
+
+    /* Header & Logo */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand img {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      background: #1e293b;
+    }
+
+    .brand-name {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    .brand-name span {
+      color: var(--accent-2);
+    }
+
+    .ceo-tag {
+      font-size: 0.85rem;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 999px;
+    }
+
+    .ceo-tag strong {
+      color: var(--accent-2);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 34px 0 24px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.7rem, 4vw, 2.4rem);
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 700px;
+      font-size: 1rem;
+    }
+
+    /* Category Cards */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-top: 12px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      background: var(--card-hover);
+      border-color: rgba(99, 102, 241, 0.5);
+    }
+
+    .card.active {
+      border-color: var(--accent-2);
+      box-shadow: 0 0 0 1px var(--accent-2);
+    }
+
+    .icon-box {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      margin-bottom: 14px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #090d16;
+    }
+
+    .card h2 {
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    /* Inner Workspace / Hub Section */
+    #hub-panel {
+      margin-top: 28px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+    }
+
+    .hub-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .hub-top h3 {
+      font-size: 1.25rem;
+    }
+
+    .btn {
+      background: linear-gradient(135deg, var(--accent), #4f46e5);
+      color: #fff;
+      border: none;
+      padding: 9px 15px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn.secondary {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .items-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+    }
+
+    .work-box {
+      background: rgba(11, 15, 25, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .work-box h4 {
+      font-size: 1rem;
+      margin-bottom: 6px;
+    }
+
+    .work-box p {
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-bottom: 12px;
+    }
+
+    .work-box a {
+      color: var(--accent-2);
+      font-size: 0.88rem;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .work-box a:hover {
+      text-decoration: underline;
+    }
+
+    /* Owner & Address Footer */
+    footer {
+      margin-top: 32px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+    }
+
+    footer h3 {
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+      color: var(--accent-2);
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .info-box strong {
+      color: var(--text);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .copy-bar {
+      margin-top: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .copy-status {
+      font-size: 0.85rem;
+      color: var(--accent-2);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="#top" onclick="openSection('video')">
+        <!-- यहाँ अपना लोगो लगाएं: logo.png या अपने लोगो का URL -->
+        <img id="site-logo" src="logo.png" alt="Piyush AI Logo" onerror="this.style.display='none'" />
+        <div class="brand-name">Piyush <span>AI</span></div>
+      </a>
+      <div class="ceo-tag">Owner &amp; CEO: <strong>पीयूष कुमार सिंह</strong></div>
+    </header>
+
+    <section class="hero">
+      <h1>स्वागत है — Video, Design &amp; Web Hub</h1>
+      <p>
+        CEO व ओनर: <strong>पीयूष कुमार सिंह</strong>। नीचे किसी भी कार्ड पर क्लिक करें ताकि उसी के अंदर तुम्हारा काम और सेक्शन खुल सके।
+      </p>
+    </section>
+
+    <section class="grid" aria-label="Categories">
+      <div class="card active" id="card-video" onclick="openSection('video')">
+        <div class="icon-box">VE</div>
+        <h2>Video Editing</h2>
+        <p>Reels, Shorts, edits, transitions और videos खोलें।</p>
+      </div>
+
+      <div class="card" id="card-design" onclick="openSection('design')">
+        <div class="icon-box">DM</div>
+        <h2>Design Making</h2>
+        <p>Thumbnails, posters, logos और designs देखें।</p>
+      </div>
+
+      <div class="card" id="card-web" onclick="openSection('web')">
+        <div class="icon-box">WM</div>
+        <h2>Website Making</h2>
+        <p>Live websites, landing pages और web projects खोलें।</p>
+      </div>
+    </section>
+
+    <section id="hub-panel" aria-live="polite">
+      <div class="hub-top">
+        <h3 id="hub-title">Video Editing</h3>
+        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+          <a id="hub-external-link" class="btn secondary" href="https://piyush-ai-ten.vercel.app/" target="_blank" rel="noopener noreferrer">
+            नया पेज खोलें
+          </a>
+        </div>
+      </div>
+      <div id="hub-items" class="items-list"></div>
+    </section>
+
+    <footer>
+      <h3>ओनर और पता (Owner &amp; Address)</h3>
+      <div class="info-grid">
+        <div class="info-box">
+          <strong>ओनर / CEO</strong>
+          पीयूष कुमार सिंह
+        </div>
+        <div class="info-box">
+          <strong>पता (Address)</strong>
+          विलेज मगैया चक, पोस्ट बनहरा, पुलिस स्टेशन गंगटा और पोस्ट ऑफिस बनहरा, डिस्ट्रिक्ट मुंगेर, पिन कोड 811213, स्टेट बिहार, इंडिया
+        </div>
+      </div>
+      <div class="copy-bar">
+        <button type="button" class="btn" onclick="copyFullDetails()">पता और CEO डिटेल कॉपी करें</button>
+        <span id="copy-status" class="copy-status"></span>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const sectionsData = {
+      video: {
+        title: "Video Editing — मेरा काम",
+        externalUrl: "https://piyush-ai-ten.vercel.app/",
+        items: [
+          {
+            title: "Reels & Shorts Editing",
+            desc: "Fast cuts, captions, color grading और trend-based edits.",
+            linkText: "प्रोजेक्ट देखें →",
+            url: "#video-reels"
+          },
+          {
+            title: "YouTube / Promo Edits",
+            desc: "Clean pacing, sound design और engaging intro/outro.",
+            linkText: "सैंपल खोलें →",
+            url: "#video-promo"
+          },
+          {
+            title: "AI Video Workflow",
+            desc: "Script, voiceover और editing को तेज़ करने वाले तरीके।",
+            linkText: "डिटेल्स देखें →",
+            url: "#video-ai"
+          }
+        ]
+      },
+      design: {
+        title: "Design Making — ग्राफिक्स और UI",
+        externalUrl: "https://piyush-ai-ten.vercel.app/",
+        items: [
+          {
+            title: "Thumbnails & Posters",
+            desc: "High-CTR thumbnails, social media banners और posters.",
+            linkText: "डिज़ाइन देखें →",
+            url: "#design-posters"
+          },
+          {
+            title: "Logo & Brand Identity",
+            desc: "Minimal icons, color palettes और brand marks.",
+            linkText: "लोगो देखें →",
+            url: "#design-logo"
+          },
+          {
+            title: "Web & App UI Mockups",
+            desc: "Clean layouts, cards और modern dark/light interfaces.",
+            linkText: "लेआउट देखें →",
+            url: "#design-ui"
+          }
+        ]
+      },
+      web: {
+        title: "Website Making — लाइव साइट्स और बिल्ड्स",
+        externalUrl: "https://piyush-ai-ten.vercel.app/",
+        items: [
+          {
+            title: "Piyush AI Main Hub",
+            desc: "तुम्हारी मुख्य वेबसाइट जहाँ सभी सेक्शन जुड़ते हैं।",
+            linkText: "साइट खोलें →",
+            url: "https://piyush-ai-ten.vercel.app/"
+          },
+          {
+            title: "Landing Pages & Portfolios",
+            desc: "Fast, responsive और mobile-friendly websites.",
+            linkText: "प्रोजेक्ट देखें →",
+            url: "#web-landing"
+          },
+          {
+            title: "Interactive Web Tools",
+            desc: "Custom cards, filters और web apps।",
+            linkText: "टूल्स देखें →",
+            url: "#web-tools"
+          }
+        ]
+      }
+    };
+
+    function openSection(key) {
+      const data = sectionsData[key];
+      if (!data) return;
+
+      document.querySelectorAll(".card").forEach((card) => card.classList.remove("active"));
+      const activeCard = document.getElementById("card-" + key);
+      if (activeCard) activeCard.classList.add("active");
+
+      document.getElementById("hub-title").textContent = data.title;
+      document.getElementById("hub-external-link").href = data.externalUrl;
+
+      const listEl = document.getElementById("hub-items");
+      listEl.innerHTML = "";
+
+      data.items.forEach((item) => {
+        const box = document.createElement("div");
+        box.className = "work-box";
+
+        const h4 = document.createElement("h4");
+        h4.textContent = item.title;
+
+        const p = document.createElement("p");
+        p.textContent = item.desc;
+
+        const a = document.createElement("a");
+        a.textContent = item.linkText;
+        a.href = item.url;
+        if (item.url.startsWith("http")) {
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+        }
+
+        box.appendChild(h4);
+        box.appendChild(p);
+        box.appendChild(a);
+        listEl.appendChild(box);
+      });
+    }
+
+    function copyFullDetails() {
+      const text =
+        "CEO & Owner: पीयूष कुमार सिंह\n" +
+        "Address: विलेज मगैयाचक, पोस्ट बनहरा, पुलिस स्टेशन गंगटा और पोस्ट ऑफिस बनहरा, डिस्ट्रिक्ट मुंगेर, पिन कोड 811213, स्टेट बिहार, इंडिया";
+      const statusEl = document.getElementById("copy-status");
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(
+          () => {
+            statusEl.textContent = "कॉपी हो गया!";
+          },
+          () => {
+            statusEl.textContent = "कॉपी नहीं हो सका, कृपया मैन्युअली कॉपी करें।";
+          }
+        );
+      } else {
+        statusEl.textContent = "इस ब्राउज़र में ऑटो-कॉपी उपलब्ध नहीं है।";
+      }
+    }
+
+    openSection("video");
+  </script>
+</body>
+</html>
