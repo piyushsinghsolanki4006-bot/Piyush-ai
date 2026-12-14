@@ -1856,3 +1856,676 @@ footer {
   </script>
 </body>
 </html>
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Piyush AI Video Studio — CEO: पीयूष कुमार सिंह</title>
+  <style>
+    :root {
+      --bg: #090d16;
+      --panel: #111827;
+      --card: #162033;
+      --card-hover: #1d2b44;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #6366f1;
+      --accent-2: #22d3ee;
+      --border: rgba(255, 255, 255, 0.1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #18233d 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    .wrap {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 20px 16px 60px;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand img {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      background: #1e293b;
+    }
+
+    .brand-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+    }
+
+    .brand-title span {
+      color: var(--accent-2);
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .ceo-badge, .sub-status {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+    }
+
+    .ceo-badge strong, .sub-status.active {
+      color: var(--accent-2);
+    }
+
+    .btn {
+      background: linear-gradient(135deg, var(--accent), #4f46e5);
+      color: #fff;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn.secondary {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    /* Subscription Box - ₹10 */
+    .sub-box {
+      margin-top: 20px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+    }
+
+    .sub-box h2 {
+      font-size: 1.15rem;
+      color: var(--accent-2);
+      margin-bottom: 6px;
+    }
+
+    .sub-box p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 14px;
+    }
+
+    .plan-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      background: var(--card);
+      border: 1px solid var(--accent-2);
+      border-radius: 14px;
+      padding: 16px;
+    }
+
+    .price-tag {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--accent-2);
+    }
+
+    .unlock-bar {
+      margin-top: 14px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="color"],
+    select {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 0.86rem;
+    }
+
+    /* Video Editor Studio */
+    .studio {
+      margin-top: 22px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+    }
+
+    .studio-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .studio-head h3 {
+      font-size: 1.2rem;
+      color: var(--accent-2);
+    }
+
+    .lock-screen {
+      background: rgba(9, 13, 22, 0.92);
+      border: 1px solid var(--accent-2);
+      border-radius: 14px;
+      padding: 26px 18px;
+      text-align: center;
+    }
+
+    .lock-screen h4 {
+      color: var(--accent-2);
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+
+    .lock-screen p {
+      color: var(--muted);
+      margin-bottom: 14px;
+      font-size: 0.9rem;
+    }
+
+    .toolbar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    label.file-btn {
+      background: var(--card);
+      border: 1px dashed var(--accent-2);
+      color: var(--accent-2);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    input[type="file"] {
+      display: none;
+    }
+
+    .controls-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+
+    .ctrl {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .ctrl span strong {
+      color: var(--text);
+    }
+
+    .video-stage {
+      position: relative;
+      background: #05080f;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 260px;
+      overflow: hidden;
+    }
+
+    .video-box {
+      position: relative;
+      display: inline-block;
+      max-width: 100%;
+    }
+
+    video {
+      max-width: 100%;
+      max-height: 380px;
+      border-radius: 10px;
+      display: block;
+      transition: transform 0.2s ease, filter 0.15s ease;
+    }
+
+    .caption-overlay {
+      position: absolute;
+      left: 50%;
+      bottom: 14%;
+      transform: translateX(-50%);
+      padding: 5px 12px;
+      border-radius: 8px;
+      font-weight: 700;
+      text-align: center;
+      pointer-events: none;
+      max-width: 90%;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .trim-bar {
+      margin-top: 14px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    footer {
+      margin-top: 26px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+    }
+
+    footer h3 {
+      color: var(--accent-2);
+      font-size: 1.05rem;
+      margin-bottom: 10px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 12px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-grid strong {
+      color: var(--text);
+      display: block;
+      margin-bottom: 3px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#top">
+        <img src="logo.png" alt="Piyush AI Logo" onerror="this.style.display='none'" />
+        <div class="brand-title">Piyush <span>AI</span> Video Studio</div>
+      </a>
+      <div class="header-right">
+        <div id="sub-badge" class="sub-status">Status: Locked</div>
+        <div class="ceo-badge">CEO &amp; Owner: <strong>पीयूष कुमार सिंह</strong></div>
+      </div>
+    </header>
+
+    <!-- मात्र ₹10 सब्सक्रिप्शन सेक्शन -->
+    <section class="sub-box">
+      <h2>Subscription — मात्र ₹10</h2>
+      <p>पूरे Video Editing Studio के सभी टूल्स खोलने के लिए मात्र <strong>₹10</strong> का सब्सक्रिप्शन लें या Demo Pass <strong>PIYUSH10</strong> डालें।</p>
+
+      <div class="plan-banner">
+        <div>
+          <strong>All-Access Video Editing Pass</strong>
+          <div style="font-size: 0.85rem; color: var(--muted);">Trim, Speed, Brightness, Contrast, Saturation, Blur, Flip, Filters &amp; Captions</div>
+        </div>
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <div class="price-tag">₹10</div>
+          <button type="button" class="btn" onclick="selectTenRupeePlan()">₹10 Plan चुनें</button>
+        </div>
+      </div>
+
+      <div class="unlock-bar">
+        <input type="text" id="pass-input" placeholder="Pass डालें (Demo: PIYUSH10)" />
+        <button type="button" class="btn" onclick="unlockEditor()">₹10 Pass से Unlock करें</button>
+        <button type="button" class="btn secondary" onclick="lockEditor()">Lock करें</button>
+        <span id="sub-msg" style="font-size: 0.86rem; color: var(--accent-2);"></span>
+      </div>
+    </section>
+
+    <!-- Video Editing Tools Studio -->
+    <section class="studio">
+      <div class="studio-head">
+        <h3>Video Editing — All-in-One Tools</h3>
+        <span id="time-readout" style="font-size: 0.85rem; color: var(--muted);">00:00 / 00:00</span>
+      </div>
+
+      <div id="lock-screen" class="lock-screen">
+        <h4>Video Editing Tools लॉक हैं</h4>
+        <p>ऊपर <strong>₹10 Plan</strong> चुनें और Demo Pass <strong>PIYUSH10</strong> डालकर Unlock करें।</p>
+        <button type="button" class="btn" onclick="document.getElementById('pass-input').focus()">Pass डालें</button>
+      </div>
+
+      <div id="editor-panel" class="hidden">
+        <div class="toolbar">
+          <label class="file-btn">
+            वीडियो फ़ाइल चुनें
+            <input type="file" id="video-file" accept="video/*" />
+          </label>
+          <button type="button" class="btn" onclick="togglePlay()">Play / Pause</button>
+          <button type="button" class="btn secondary" onclick="restartVideo()">Restart</button>
+          <button type="button" class="btn secondary" onclick="flipHorizontal()">Flip Horizontal</button>
+          <button type="button" class="btn secondary" onclick="flipVertical()">Flip Vertical</button>
+          <button type="button" class="btn secondary" onclick="resetAllTools()">Reset All</button>
+        </div>
+
+        <div class="controls-grid">
+          <div class="ctrl">
+            <span>Playback Speed: <strong id="val-speed">1x</strong></span>
+            <select id="ctrl-speed" onchange="updateVideo()">
+              <option value="0.25">0.25x</option>
+              <option value="0.5">0.5x</option>
+              <option value="1" selected>1x (Normal)</option>
+              <option value="1.25">1.25x</option>
+              <option value="1.5">1.5x</option>
+              <option value="2">2x</option>
+            </select>
+          </div>
+
+          <div class="ctrl">
+            <span>Color Preset</span>
+            <select id="ctrl-preset" onchange="updateVideo()">
+              <option value="none">None</option>
+              <option value="grayscale(100%)">Black &amp; White</option>
+              <option value="sepia(85%)">Sepia / Retro</option>
+              <option value="invert(100%)">Invert</option>
+            </select>
+          </div>
+
+          <div class="ctrl">
+            <span>Brightness: <strong id="val-bright">100%</strong></span>
+            <input type="range" id="ctrl-bright" min="30" max="180" value="100" oninput="updateVideo()" />
+          </div>
+
+          <div class="ctrl">
+            <span>Contrast: <strong id="val-contrast">100%</strong></span>
+            <input type="range" id="ctrl-contrast" min="30" max="180" value="100" oninput="updateVideo()" />
+          </div>
+
+          <div class="ctrl">
+            <span>Saturation: <strong id="val-sat">100%</strong></span>
+            <input type="range" id="ctrl-sat" min="0" max="220" value="100" oninput="updateVideo()" />
+          </div>
+
+          <div class="ctrl">
+            <span>Blur: <strong id="val-blur">0px</strong></span>
+            <input type="range" id="ctrl-blur" min="0" max="12" value="0" oninput="updateVideo()" />
+          </div>
+        </div>
+
+        <!-- Caption / Text Overlay Tool -->
+        <div class="toolbar">
+          <input type="text" id="caption-input" placeholder="वीडियो पर Caption / Text लिखें..." oninput="updateCaption()" />
+          <input type="color" id="caption-color" value="#ffffff" title="Text Color" onchange="updateCaption()" />
+          <input type="color" id="caption-bg" value="#000000" title="Box Color" onchange="updateCaption()" />
+          <input type="number" id="caption-size" min="12" max="48" value="20" style="width: 75px;" onchange="updateCaption()" />
+        </div>
+
+        <!-- Trim / Cut Range Tool -->
+        <div class="trim-bar">
+          <label>Trim Start (sec): <input type="number" id="trim-start" min="0" value="0" step="0.5" style="width: 80px;" /></label>
+          <label>Trim End (sec): <input type="number" id="trim-end" min="0" value="0" step="0.5" style="width: 80px;" /></label>
+          <button type="button" class="btn secondary" onclick="setTrimEndToDuration()">End = Full Length</button>
+          <span id="trim-status" style="color: var(--accent-2);">Trim Range: Start से End तक auto-loop</span>
+        </div>
+
+        <div class="video-stage">
+          <div class="video-box">
+            <video id="video-player" controls></video>
+            <div id="caption-box" class="caption-overlay" style="display: none;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <h3>ओनर और पता</h3>
+      <div class="footer-grid">
+        <div>
+          <strong>CEO / Owner</strong>
+          पीयूष कुमार सिंह
+        </div>
+        <div>
+          <strong>Address</strong>
+          विलेज मगैया चक, पोस्ट बनहरा, पुलिस स्टेशन गंगटा और पोस्ट ऑफिस बनहरा, डिस्ट्रिक्ट मुंगेर, पिन कोड 811213, स्टेट बिहार, इंडिया
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const PASS_CODE = "PIYUSH10";
+    let unlocked = false;
+    let flipX = 1;
+    let flipY = 1;
+
+    function selectTenRupeePlan() {
+      document.getElementById("sub-msg").textContent =
+        "₹10 प्लान चुना गया! Demo Pass 'PIYUSH10' डालकर Unlock करें।";
+    }
+
+    function syncLockUI() {
+      const lockEl = document.getElementById("lock-screen");
+      const panelEl = document.getElementById("editor-panel");
+      const badge = document.getElementById("sub-badge");
+
+      if (unlocked) {
+        lockEl.classList.add("hidden");
+        panelEl.classList.remove("hidden");
+        badge.textContent = "Status: ₹10 Active";
+        badge.classList.add("active");
+      } else {
+        lockEl.classList.remove("hidden");
+        panelEl.classList.add("hidden");
+        badge.textContent = "Status: Locked";
+        badge.classList.remove("active");
+      }
+    }
+
+    function unlockEditor() {
+      const code = document.getElementById("pass-input").value.trim().toUpperCase();
+      const msg = document.getElementById("sub-msg");
+      if (code === PASS_CODE) {
+        unlocked = true;
+        msg.textContent = "₹10 सब्सक्रिप्शन एक्टिव! सभी Video Editing टूल्स खुल गए हैं।";
+        syncLockUI();
+      } else {
+        msg.textContent = "गलत कोड! Demo के लिए PIYUSH10 लिखें।";
+      }
+    }
+
+    function lockEditor() {
+      unlocked = false;
+      document.getElementById("sub-msg").textContent = "टूल्स लॉक कर दिए गए हैं।";
+      syncLockUI();
+    }
+
+    const video = document.getElementById("video-player");
+
+    document.getElementById("video-file").addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      video.src = URL.createObjectURL(file);
+      video.load();
+    });
+
+    video.addEventListener("loadedmetadata", () => {
+      const dur = Math.floor(video.duration || 0);
+      document.getElementById("trim-end").value = dur;
+      updateTimeReadout();
+    });
+
+    video.addEventListener("timeupdate", () => {
+      updateTimeReadout();
+      const startSec = parseFloat(document.getElementById("trim-start").value) || 0;
+      const endSec = parseFloat(document.getElementById("trim-end").value) || 0;
+      if (endSec > startSec && video.currentTime >= endSec) {
+        video.currentTime = startSec;
+      }
+    });
+
+    function formatSec(sec) {
+      const s = Math.max(0, Math.floor(sec || 0));
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return `${String(m).padStart(2, "0")}:${String(r).padStart(2, "0")}`;
+    }
+
+    function updateTimeReadout() {
+      document.getElementById("time-readout").textContent =
+        `${formatSec(video.currentTime)} / ${formatSec(video.duration)}`;
+    }
+
+    function setTrimEndToDuration() {
+      if (video.duration) {
+        document.getElementById("trim-end").value = Math.floor(video.duration);
+      }
+    }
+
+    function togglePlay() {
+      if (!video.src) return;
+      const startSec = parseFloat(document.getElementById("trim-start").value) || 0;
+      if (video.paused) {
+        if (startSec > 0 && video.currentTime < startSec) {
+          video.currentTime = startSec;
+        }
+        video.play();
+      } else {
+        video.pause();
+      }
+    }
+
+    function restartVideo() {
+      if (!video.src) return;
+      const startSec = parseFloat(document.getElementById("trim-start").value) || 0;
+      video.currentTime = startSec;
+      video.play();
+    }
+
+    function flipHorizontal() {
+      flipX = flipX === 1 ? -1 : 1;
+      updateVideo();
+    }
+
+    function flipVertical() {
+      flipY = flipY === 1 ? -1 : 1;
+      updateVideo();
+    }
+
+    function updateVideo() {
+      const speed = parseFloat(document.getElementById("ctrl-speed").value);
+      const preset = document.getElementById("ctrl-preset").value;
+      const bright = document.getElementById("ctrl-bright").value;
+      const contrast = document.getElementById("ctrl-contrast").value;
+      const sat = document.getElementById("ctrl-sat").value;
+      const blur = document.getElementById("ctrl-blur").value;
+
+      document.getElementById("val-speed").textContent = speed + "x";
+      document.getElementById("val-bright").textContent = bright + "%";
+      document.getElementById("val-contrast").textContent = contrast + "%";
+      document.getElementById("val-sat").textContent = sat + "%";
+      document.getElementById("val-blur").textContent = blur + "px";
+
+      video.playbackRate = speed;
+      const extraPreset = preset === "none" ? "" : ` ${preset}`;
+      video.style.filter =
+        `brightness(${bright}%) contrast(${contrast}%) saturate(${sat}%) blur(${blur}px)${extraPreset}`;
+      video.style.transform = `scale(${flipX}, ${flipY})`;
+    }
+
+    function updateCaption() {
+      const text = document.getElementById("caption-input").value;
+      const color = document.getElementById("caption-color").value;
+      const bg = document.getElementById("caption-bg").value;
+      const size = document.getElementById("caption-size").value || 20;
+      const box = document.getElementById("caption-box");
+
+      if (!text.trim()) {
+        box.style.display = "none";
+        return;
+      }
+      box.style.display = "block";
+      box.textContent = text;
+      box.style.color = color;
+      box.style.backgroundColor = bg;
+      box.style.fontSize = size + "px";
+    }
+
+    function resetAllTools() {
+      flipX = 1;
+      flipY = 1;
+      document.getElementById("ctrl-speed").value = "1";
+      document.getElementById("ctrl-preset").value = "none";
+      document.getElementById("ctrl-bright").value = "100";
+      document.getElementById("ctrl-contrast").value = "100";
+      document.getElementById("ctrl-sat").value = "100";
+      document.getElementById("ctrl-blur").value = "0";
+      document.getElementById("caption-input").value = "";
+      document.getElementById("trim-start").value = "0";
+      if (video.duration) {
+        document.getElementById("trim-end").value = Math.floor(video.duration);
+      }
+      updateCaption();
+      updateVideo();
+      
