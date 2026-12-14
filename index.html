@@ -1149,3 +1149,710 @@ footer {
   </script>
 </body>
 </html>
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Piyush AI Studio — CEO: पीयूष कुमार सिंह</title>
+  <style>
+    :root {
+      --bg: #090d16;
+      --panel: #111827;
+      --card: #162033;
+      --card-hover: #1d2b44;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #6366f1;
+      --accent-2: #22d3ee;
+      --border: rgba(255, 255, 255, 0.1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #18233d 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 20px 16px 60px;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand img {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      background: #1e293b;
+    }
+
+    .brand-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+    }
+
+    .brand-title span {
+      color: var(--accent-2);
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .ceo-badge, .sub-status {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+    }
+
+    .ceo-badge strong, .sub-status.active {
+      color: var(--accent-2);
+    }
+
+    .btn {
+      background: linear-gradient(135deg, var(--accent), #4f46e5);
+      color: #fff;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn.secondary {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .plans-box {
+      margin-top: 20px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+    }
+
+    .plans-box h2 {
+      font-size: 1.15rem;
+      color: var(--accent-2);
+      margin-bottom: 6px;
+    }
+
+    .plans-box p.sub-note {
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-bottom: 16px;
+    }
+
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    .plan-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+    }
+
+    .plan-card h3 {
+      font-size: 1rem;
+      margin-bottom: 4px;
+    }
+
+    .price {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--accent-2);
+      margin-bottom: 8px;
+    }
+
+    .plan-card ul {
+      list-style: none;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-bottom: 12px;
+    }
+
+    .unlock-bar {
+      margin-top: 16px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    input[type="text"],
+    select,
+    input[type="color"] {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 11px;
+      font-size: 0.88rem;
+    }
+
+    .launcher-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 22px;
+    }
+
+    .app-icon-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .app-icon-card:hover {
+      transform: translateY(-3px);
+      background: var(--card-hover);
+    }
+
+    .app-icon-card.active {
+      border-color: var(--accent-2);
+      box-shadow: 0 0 0 1px var(--accent-2);
+    }
+
+    .app-icon-card h2 {
+      font-size: 1.05rem;
+      margin-bottom: 3px;
+    }
+
+    .app-icon-card p {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .workspace {
+      position: relative;
+      margin-top: 22px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      overflow: hidden;
+    }
+
+    .workspace-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .workspace-header h3 {
+      font-size: 1.2rem;
+      color: var(--accent-2);
+    }
+
+    .lock-overlay {
+      background: rgba(9, 13, 22, 0.92);
+      border: 1px solid var(--accent-2);
+      border-radius: 14px;
+      padding: 28px 18px;
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .lock-overlay h4 {
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+      color: var(--accent-2);
+    }
+
+    .lock-overlay p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 14px;
+    }
+
+    .app-view {
+      display: none;
+    }
+
+    .app-view.active {
+      display: block;
+    }
+
+    .toolbar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    label.file-btn {
+      background: var(--card);
+      border: 1px dashed var(--accent-2);
+      color: var(--accent-2);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    input[type="file"] {
+      display: none;
+    }
+
+    .video-stage {
+      background: #05080f;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      text-align: center;
+    }
+
+    video {
+      width: 100%;
+      max-height: 350px;
+      border-radius: 10px;
+      background: #000;
+    }
+
+    .range-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .canvas-wrap {
+      background: #05080f;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px;
+      overflow: auto;
+      text-align: center;
+    }
+
+    canvas {
+      background: #111827;
+      border-radius: 10px;
+      max-width: 100%;
+      touch-action: none;
+      cursor: crosshair;
+    }
+
+    .web-split {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 14px;
+    }
+
+    textarea.code-box {
+      width: 100%;
+      min-height: 280px;
+      background: #05080f;
+      color: #e2e8f0;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86rem;
+    }
+
+    iframe.preview-frame {
+      width: 100%;
+      min-height: 280px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    footer {
+      margin-top: 26px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+    }
+
+    footer h3 {
+      font-size: 1.05rem;
+      color: var(--accent-2);
+      margin-bottom: 10px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 12px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-grid strong {
+      color: var(--text);
+      display: block;
+      margin-bottom: 3px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#top" onclick="switchApp('video')">
+        <img src="logo.png" alt="Piyush AI Logo" onerror="this.style.display='none'" />
+        <div class="brand-title">Piyush <span>AI</span> Studio</div>
+      </a>
+      <div class="header-right">
+        <div id="sub-badge" class="sub-status">Status: Locked</div>
+        <div class="ceo-badge">CEO &amp; Owner: <strong>पीयूष कुमार सिंह</strong></div>
+      </div>
+    </header>
+
+    <section class="plans-box" id="plans-section">
+      <h2>Subscription Plans (सब्सक्रिप्शन प्लान्स)</h2>
+      <p class="sub-note">
+        सभी इन-बिल्ट टूल्स इस्तेमाल करने के लिए सब्सक्रिप्शन प्लान चुनें या अपना Access Pass डालें। (Demo Pass: <strong>PIYUSHPRO</strong>)
+      </p>
+
+      <div class="plans-grid">
+        <div class="plan-card">
+          <h3>Monthly Creator</h3>
+          <div class="price">₹199 / माह</div>
+          <ul>
+            <li>• Video Editing Studio</li>
+            <li>• Photo &amp; Drawing App</li>
+            <li>• Website Making Studio</li>
+          </ul>
+          <button type="button" class="btn" onclick="selectPlan('Monthly Creator (₹199/माह)')">Plan चुनें</button>
+        </div>
+
+        <div class="plan-card">
+          <h3>Pro Annual</h3>
+          <div class="price">₹1,499 / साल</div>
+          <ul>
+            <li>• सभी टूल्स का पूरा एक्सेस</li>
+            <li>• Priority Updates</li>
+            <li>• Creator Badge</li>
+          </ul>
+          <button type="button" class="btn" onclick="selectPlan('Pro Annual (₹1,499/साल)')">Plan चुनें</button>
+        </div>
+      </div>
+
+      <div class="unlock-bar">
+        <input type="text" id="pass-input" placeholder="Access Pass डालें (Demo: PIYUSHPRO)" />
+        <button type="button" class="btn" onclick="unlockStudio()">Unlock Tools</button>
+        <button type="button" class="btn secondary" onclick="lockStudio()">Lock</button>
+        <span id="sub-msg" style="font-size: 0.85rem; color: var(--accent-2);"></span>
+      </div>
+    </section>
+
+    <section class="launcher-grid" aria-label="Built-in Apps">
+      <div class="app-icon-card active" id="tab-video" onclick="switchApp('video')">
+        <h2>Video Editing</h2>
+        <p>वीडियो एडिटिंग ऐप खोलें</p>
+      </div>
+      <div class="app-icon-card" id="tab-photo" onclick="switchApp('photo')">
+        <h2>Photo &amp; Drawing</h2>
+        <p>फ़ोटो एडिटिंग व ड्राइंग ऐप खोलें</p>
+      </div>
+      <div class="app-icon-card" id="tab-web" onclick="switchApp('web')">
+        <h2>Website Making</h2>
+        <p>वेबसाइट बिल्डर ऐप खोलें</p>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <div class="workspace-header">
+        <h3 id="workspace-title">इनबिल्ट Video Editing ऐप</h3>
+        <span style="font-size: 0.82rem; color: var(--muted);">Piyush AI Studio</span>
+      </div>
+
+      <div id="lock-screen" class="lock-overlay">
+        <h4>यह टूल सब्सक्रिप्शन लॉक है</h4>
+        <p>ऊपर प्लान चुनें या Demo Pass <strong>PIYUSHPRO</strong> डालकर Unlock Tools पर क्लिक करें।</p>
+        <button type="button" class="btn" onclick="document.getElementById('pass-input').focus()">Pass डालें</button>
+      </div>
+
+      <div id="studio-tools" class="hidden">
+        <div id="view-video" class="app-view active">
+          <div class="toolbar">
+            <label class="file-btn">
+              वीडियो चुनें
+              <input type="file" id="video-upload" accept="video/*" />
+            </label>
+            <button type="button" class="btn" onclick="togglePlay()">Play / Pause</button>
+            <select id="video-speed" onchange="changeSpeed()">
+              <option value="0.5">0.5x</option>
+              <option value="1" selected>1x</option>
+              <option value="1.5">1.5x</option>
+              <option value="2">2x</option>
+            </select>
+            <div class="range-group">
+              <span>Brightness</span>
+              <input type="range" id="video-bright" min="50" max="150" value="100" oninput="applyVideoFilter()" />
+            </div>
+          </div>
+          <div class="video-stage">
+            <video id="video-player" controls></video>
+          </div>
+        </div>
+
+        <div id="view-photo" class="app-view">
+          <div class="toolbar">
+            <label class="file-btn">
+              फ़ोटो अपलोड करें
+              <input type="file" id="photo-upload" accept="image/*" />
+            </label>
+            <input type="color" id="brush-color" value="#22d3ee" />
+            <input type="text" id="canvas-text" placeholder="टेक्स्ट लिखें..." />
+            <button type="button" class="btn secondary" onclick="addTextToCanvas()">Text जोड़ें</button>
+            <button type="button" class="btn secondary" onclick="clearCanvas()">Clear</button>
+            <button type="button" class="btn" onclick="downloadCanvas()">Download</button>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="draw-canvas" width="760" height="360"></canvas>
+          </div>
+        </div>
+
+        <div id="view-web" class="app-view">
+          <div class="toolbar">
+            <button type="button" class="btn" onclick="runWebCode()">Preview चलाएं</button>
+            <button type="button" class="btn secondary" onclick="downloadWebCode()">HTML Download</button>
+          </div>
+          <div class="web-split">
+            <textarea id="web-code" class="code-box" oninput="runWebCode()"><h1>मेरी वेबसाइट</h1><p>CEO: पीयूष कुमार सिंह</p></textarea>
+            <iframe id="web-preview" class="preview-frame" title="Preview"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <h3>ओनर और पता</h3>
+      <div class="footer-grid">
+        <div>
+          <strong>CEO / Owner</strong>
+          पीयूष कुमार सिंह
+        </div>
+        <div>
+          <strong>Address</strong>
+          विलेज मगैया चक, पोस्ट बनहरा, पुलिस स्टेशन गंगटा और पोस्ट ऑफिस बनहरा, डिस्ट्रिक्ट मुंगेर, पिन कोड 811213, स्टेट बिहार, इंडिया
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const DEMO_PASS = "PIYUSHPRO";
+    let isUnlocked = false;
+
+    function selectPlan(planName) {
+      document.getElementById("sub-msg").textContent =
+        planName + " चुना गया। अभी Demo Pass 'PIYUSHPRO' डालकर Unlock करें।";
+    }
+
+    function updateLockUI() {
+      const lockScreen = document.getElementById("lock-screen");
+      const studioTools = document.getElementById("studio-tools");
+      const badge = document.getElementById("sub-badge");
+
+      if (isUnlocked) {
+        lockScreen.classList.add("hidden");
+        studioTools.classList.remove("hidden");
+        badge.textContent = "Status: Subscribed";
+        badge.classList.add("active");
+        runWebCode();
+      } else {
+        lockScreen.classList.remove("hidden");
+        studioTools.classList.add("hidden");
+        badge.textContent = "Status: Locked";
+        badge.classList.remove("active");
+      }
+    }
+
+    function unlockStudio() {
+      const val = document.getElementById("pass-input").value.trim().toUpperCase();
+      const msg = document.getElementById("sub-msg");
+      if (val === DEMO_PASS) {
+        isUnlocked = true;
+        msg.textContent = "सब्सक्रिप्शन एक्टिव हो गया! टूल्स खुल गए हैं।";
+        updateLockUI();
+      } else {
+        msg.textContent = "गलत पास! Demo के लिए PIYUSHPRO लिखें।";
+      }
+    }
+
+    function lockStudio() {
+      isUnlocked = false;
+      document.getElementById("sub-msg").textContent = "टूल्स लॉक कर दिए गए हैं।";
+      updateLockUI();
+    }
+
+    function switchApp(appKey) {
+      const titles = {
+        video: "इनबिल्ट Video Editing ऐप",
+        photo: "इनबिल्ट Photo & Drawing ऐप",
+        web: "इनबिल्ट Website Making ऐप"
+      };
+      document.querySelectorAll(".app-icon-card").forEach((el) => el.classList.remove("active"));
+      document.querySelectorAll(".app-view").forEach((el) => el.classList.remove("active"));
+      document.getElementById("tab-" + appKey).classList.add("active");
+      document.getElementById("view-" + appKey).classList.add("active");
+      document.getElementById("workspace-title").textContent = titles[appKey];
+      if (isUnlocked && appKey === "web") runWebCode();
+    }
+
+    const videoEl = document.getElementById("video-player");
+    document.getElementById("video-upload").addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (file) {
+        videoEl.src = URL.createObjectURL(file);
+        videoEl.load();
+      }
+    });
+    function togglePlay() {
+      if (!videoEl.src) return;
+      videoEl.paused ? videoEl.play() : videoEl.pause();
+    }
+    function changeSpeed() {
+      videoEl.playbackRate = parseFloat(document.getElementById("video-speed").value);
+    }
+    function applyVideoFilter() {
+      const b = document.getElementById("video-bright").value;
+      videoEl.style.filter = `brightness(${b}%)`;
+    }
+
+    const canvas = document.getElementById("draw-canvas");
+    const ctx = canvas.getContext("2d");
+    let drawing = false;
+
+    function getPos(evt) {
+      const rect = canvas.getBoundingClientRect();
+      const cx = evt.touches ? evt.touches[0].clientX : evt.clientX;
+      const cy = evt.touches ? evt.touches[0].clientY : evt.clientY;
+      return {
+        x: ((cx - rect.left) / rect.width) * canvas.width,
+        y: ((cy - rect.top) / rect.height) * canvas.height
+      };
+    }
+    function startDraw(evt) {
+      evt.preventDefault();
+      drawing = true;
+      const p = getPos(evt);
+      ctx.beginPath();
+      ctx.moveTo(p.x, p.y);
+    }
+    function moveDraw(evt) {
+      if (!drawing) return;
+      evt.preventDefault();
+      const p = getPos(evt);
+      ctx.strokeStyle = document.getElementById("brush-color").value;
+      ctx.lineWidth = 4;
+      ctx.lineCap = "round";
+      ctx.lineTo(p.x, p.y);
+      ctx.stroke();
+    }
+    function endDraw() {
+      drawing = false;
+      ctx.beginPath();
+    }
+    canvas.addEventListener("mousedown", startDraw);
+    canvas.addEventListener("mousemove", moveDraw);
+    window.addEventListener("mouseup", endDraw);
+    canvas.addEventListener("touchstart", startDraw, { passive: false });
+    canvas.addEventListener("touchmove", moveDraw, { passive: false });
+    window.addEventListener("touchend", endDraw);
+
+    document.getElementById("photo-upload").addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const img = new Image();
+      img.onload = () => {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+      };
+      img.src = URL.createObjectURL(file);
+    });
+    function addTextToCanvas() {
+      const txt = document.getElementById("canvas-text").value.trim();
+      if (!txt) return;
+      ctx.fillStyle = document.getElementById("brush-color").value;
+      ctx.font = "bold 22px sans-serif";
+      ctx.fillText(txt, 25, 45);
+    }
+    function clearCanvas() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+    }
+    function downloadCanvas() {
+      const a = document.createElement("a");
+      a.download = "piyush-design.png";
+      a.href = canvas.toDataURL("image/png");
+      a.click();
+    }
+
+    function runWebCode() {
+      document.getElementById("web-preview").srcdoc = document.getElementById("web-code").value;
+    }
+    function downloadWebCode() {
+      const blob = new Blob([document.getElementById("web-code").value], { type: "text/html" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "website.html";
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    updateLockUI();
+  </script>
+</body>
+</html>
