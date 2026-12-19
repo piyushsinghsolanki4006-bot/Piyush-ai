@@ -107,38 +107,39 @@ footer{padding:30px;text-align:center;background:#10172b;color:#9aabc9}
 </div>
 </section>
 
-<section id="chat">
-<h2>PIYUSH AI Chatbot Demo</h2>
-<div id="chatbox">
-<div id="messages">Welcome to PIYUSH AI! This is a demo chatbot interface.</div>
-<input id="question" placeholder="Type your message...">
-<button class="btn" onclick="sendMessage()">Send Message</button>
-</div>
-<p style="margin-top:15px">Note: This is a demo interface. A real AI response requires a connected AI backend.</p>
-</section>
+async function sendMessage() {
+  const input = document.getElementById("question");
+  const messages = document.getElementById("messages");
+  const value = input.value.trim();
 
-<section id="contact">
-<h2>Contact Us</h2>
-<p>Want to connect with PIYUSH AI?</p>
-<p>Phone: <a href="tel:+917360864006" style="color:#00d9ff">7360864006</a></p>
-<p>WhatsApp: <a href="https://wa.me/917360864006" style="color:#00d9ff">Contact on WhatsApp</a></p>
-</section>
+  if (!value) return;
 
-<footer>
-<p>© 2026 PIYUSH AI. All Rights Reserved.</p>
-<p>Powered by Innovation and Technology.</p>
-</footer>
+  messages.textContent += "\n\nYou: " + value;
+  input.value = "";
+  messages.textContent += "\nPIYUSH AI: Thinking...";
 
-<script>
-function sendMessage(){
- const input=document.getElementById("question");
- const messages=document.getElementById("messages");
- const value=input.value.trim();
- if(!value)return;
- messages.textContent+="\n\nYou: "+value+"\nPIYUSH AI: Thanks for your message! This demo needs an AI backend to generate intelligent answers.";
- input.value="";
-}
-</script>
+  try {
+    const response = await fetch("/api/chat", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({ message: value })
+    });
+
+    const data = await response.json();
+
+    messages.textContent = messages.textContent.replace(
+      "\nPIYUSH AI: Thinking...",
+      "\nPIYUSH AI: " + (data.answer || data.error || "No response received.")
+    );
+  } catch (error) {
+    messages.textContent = messages.textContent.replace(
+      "\nPIYUSH AI: Thinking...",
+      "\nPIYUSH AI: Connection error. Please try again."
+    );
+  }
+}</script>
 
 </body>
 </html>
