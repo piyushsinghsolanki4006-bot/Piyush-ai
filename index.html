@@ -106,7 +106,25 @@ footer{padding:30px;text-align:center;background:#10172b;color:#9aabc9}
 <div class="card"><h3>AI Assistant</h3><p>Explore an AI assistant demo below.</p></div>
 </div>
 </section>
+<section id="chat">
+  <h2>PIYUSH AI Chatbot</h2>
 
+  <div id="chatbox">
+    <div id="messages">
+      Welcome to PIYUSH AI! Ask me anything.
+    </div>
+
+    <input
+      id="question"
+      type="text"
+      placeholder="Type your message..."
+    >
+
+    <button class="btn" onclick="sendMessage()">
+      Send Message
+    </button>
+  </div>
+</section>
 <script> async function sendMessage() {
   const input = document.getElementById("question");
   const messages = document.getElementById("messages");
